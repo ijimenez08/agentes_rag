@@ -1,0 +1,12 @@
+# Credenciales y configuración privada
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.runtime/
+
+# Archivos locales de Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
