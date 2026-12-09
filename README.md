@@ -192,6 +192,10 @@ ADMIN_PASSWORD_HASH=pbkdf2_sha256$...
 
 Copia la línea completa al archivo `.env` y reinicia la aplicación.
 
+En Streamlit Community Cloud, agrega `ADMIN_USERNAME` y el nuevo `ADMIN_PASSWORD_HASH` en **App settings → Secrets**, con sintaxis TOML. Usa [la plantilla de secretos](.streamlit/secrets.toml.example) como referencia. Guarda allí también las claves del proveedor. Si ya hay variables de entorno con esos nombres, actualízalas o elimínalas: la aplicación las lee antes que los secretos de Streamlit.
+
+Si una credencial estuvo en Git, cambia primero la contraseña en todos los lugares donde se utilizó. Quitar los valores de la rama principal no los elimina de los commits anteriores. Consulta la [guía de GitHub para retirar datos sensibles](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository).
+
 ## Ejecución
 
 ```bash
@@ -418,7 +422,6 @@ https://agentesrag-prxhhkx3gwyzzhy6hzmp4h.streamlit.app
 
 por seguridad la api de nvidia no esta disponible, te recomiendo que accedas al panel de configuracion para que puedas colocar la api directamente.
 
-para acceder en la web te dejo el usuario que es "admin_rag" y pass "abc123456789", sin tu llave api no funciona el modelo, puedes ejecutarlo en local.
 
 
 
